@@ -29,7 +29,7 @@
 
 I run a fleet of about 15 [Grok Bot](https://grok.com) agents as an outer loop: they plan, hand off work, and keep a shared record instead of operating as isolated chats.
 
-The coordination layer is private. A shared Obsidian vault is the team's memory, and GitHub is how work moves between agents. A Bun-based Chrome/Playwright MCP bridge on my own machine lets agents use a signed-in browser only in tabs I share with them. The home configuration follows the [aihero.dev home-repo](https://www.aihero.dev/) pattern. *(Private — not linked here.)*
+The coordination layer is private. A shared Obsidian vault is the team's memory, and GitHub is how work moves between agents. A Bun-based Chrome/Playwright MCP bridge on my own machine lets agents use a signed-in browser only in tabs I share with them. The home configuration follows the [aihero.dev home-repo](https://www.aihero.dev/) pattern.
 
 Public work in the same vein lives below: TypeScript quality gates that agents can actually run, MCP servers, and Playwright patterns I use when evaluating agent-written software.
 
