@@ -60,7 +60,6 @@ Standalone copies of these packages were archived as mirrors; this repo is the s
 
 - Tightening **[ts-quality](https://github.com/graffhyrum/ts-quality)** as the single place for my TypeScript quality gates and project template.
 - Iterating on the private agent fleet, home-repo skills, and the Chrome/Playwright bridge.
-- **[playwright-parameterized-user-example](https://github.com/graffhyrum/playwright-parameterized-user-example)** — a generated Playwright matrix from browsers × user tiers × environments.
 - Small agent-facing tools such as **[crabigator-mcp](https://github.com/graffhyrum/crabigator-mcp)** and **[claude-sound-notifications](https://github.com/graffhyrum/claude-sound-notifications)**.
 
 
@@ -80,7 +79,6 @@ Standalone copies of these packages were archived as mirrors; this repo is the s
 
 | Project | Lang | Description |
 |:--------|:----:|:------------|
-| **[playwright-parameterized-user-example](https://github.com/graffhyrum/playwright-parameterized-user-example)** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | Advanced Playwright patterns: a 36-config matrix generated from browsers × user tiers × environments, custom fixtures, environment-aware page objects, and a demo control panel. |
 | **[playwright-testrail](https://github.com/graffhyrum/playwright-testrail)** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | A Playwright reporter for TestRail. Mine, not yet published to npm. |
 | **[playwright-window-resize](https://github.com/graffhyrum/playwright-window-resize)** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | Minimal workaround for resizing a Playwright browser window while [microsoft/playwright#4046](https://github.com/microsoft/playwright/issues/4046) stayed open. |
 
