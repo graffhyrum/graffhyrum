@@ -60,7 +60,7 @@ Standalone copies of these packages were archived as mirrors; this repo is the s
 
 - Tightening **[ts-quality](https://github.com/graffhyrum/ts-quality)** as the single place for my TypeScript quality gates and project template.
 - Iterating on the private agent fleet, home-repo skills, and the Chrome/Playwright bridge.
-- Portfolio-grade demos that show how I test: **[python-sdet-demo](https://github.com/graffhyrum/python-sdet-demo)** (contract-first Python) and **[playwright-parameterized-user-example](https://github.com/graffhyrum/playwright-parameterized-user-example)** (a generated Playwright matrix).
+- **[playwright-parameterized-user-example](https://github.com/graffhyrum/playwright-parameterized-user-example)** — a generated Playwright matrix from browsers × user tiers × environments.
 - Small agent-facing tools such as **[crabigator-mcp](https://github.com/graffhyrum/crabigator-mcp)** and **[claude-sound-notifications](https://github.com/graffhyrum/claude-sound-notifications)**.
 
 
@@ -73,10 +73,8 @@ Standalone copies of these packages were archived as mirrors; this repo is the s
 | Project | Lang | Description |
 |:--------|:----:|:------------|
 | **[ts-quality](https://github.com/graffhyrum/ts-quality)** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | Bun workspace for the quality tools and template in the section above. |
-| **[python-sdet-demo](https://github.com/graffhyrum/python-sdet-demo)** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | Contract-first SDET portfolio: shared schemas, a fake marketing-event system under test, SQL-style validation, release checks, and a quality gate via uv. |
 | **[warpgate](https://github.com/graffhyrum/warpgate)** | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) | Multi-provider infrastructure gateway with a pluggable provider interface, concurrent fan-out, request tracing, and a Bubbletea TUI. Uses mock AWS, GCP, and Azure providers. |
 | **[time-budget](https://github.com/graffhyrum/time-budget)** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | Desktop app of xkcd #1205, "Is It Worth the Time?": enter how often you do a task and how much you shave off, and it shows how long you can spend automating it. Built with Electrobun. |
-| **[bisect-demo](https://github.com/graffhyrum/bisect-demo)** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | A small repo with an intentional bug and scripts for learning `git bisect`. |
 
 ### Testing & Playwright
 
@@ -85,7 +83,6 @@ Standalone copies of these packages were archived as mirrors; this repo is the s
 | **[playwright-parameterized-user-example](https://github.com/graffhyrum/playwright-parameterized-user-example)** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | Advanced Playwright patterns: a 36-config matrix generated from browsers × user tiers × environments, custom fixtures, environment-aware page objects, and a demo control panel. |
 | **[playwright-testrail](https://github.com/graffhyrum/playwright-testrail)** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | A Playwright reporter for TestRail. Mine, not yet published to npm. |
 | **[playwright-window-resize](https://github.com/graffhyrum/playwright-window-resize)** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | Minimal workaround for resizing a Playwright browser window while [microsoft/playwright#4046](https://github.com/microsoft/playwright/issues/4046) stayed open. |
-| **[playwright-project-demo](https://github.com/graffhyrum/playwright-project-demo)** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | Playwright project builder that turns env flags into concurrent environment projects (prod, preprod, stage, release, local) with shared setup/teardown and per-env base URLs — a template and reference library from my first professional QA automation work. |
 
 ### AI & agent tools
 
@@ -102,13 +99,14 @@ Standalone copies of these packages were archived as mirrors; this repo is the s
 | **[portfolio_rs](https://github.com/graffhyrum/portfolio_rs)** | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | Earlier portfolio site in Rust: Axum, Askama, Tower, and htmx. |
 | **[pendragon-website](https://github.com/graffhyrum/pendragon-website)** | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | Still earlier portfolio site in Rust, hosted on Shuttle. |
 
-### Games
+### Lua, on the side
+
+Lua is a side interest. These retail World of Warcraft addons are on CurseForge and people actually use them.
 
 | Project | Lang | Description |
 |:--------|:----:|:------------|
-| **[NoMoreWorldQuests](https://github.com/graffhyrum/NoMoreWorldQuests)** | ![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=flat-square&logo=lua&logoColor=white) | Retail WoW addon that hides world-quest presentation (pins, tracker lines, talking heads) while quests still complete. Off by default. |
-| **[ProfessionTraitSearch](https://github.com/graffhyrum/ProfessionTraitSearch)** | ![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=flat-square&logo=lua&logoColor=white) | Searchable specialization index for retail profession spec trees: specializations, sub-specializations, and perks. |
-| **[HewwoAddon](https://github.com/graffhyrum/HewwoAddon)** | ![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=flat-square&logo=lua&logoColor=white) | Retail WoW UI addon with a movable summary frame, optional cast and currency tracking, and a minimap data-broker button. |
+| **[NoMoreWorldQuests](https://github.com/graffhyrum/NoMoreWorldQuests)** | ![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=flat-square&logo=lua&logoColor=white) | Retail WoW addon that hides world-quest presentation (pins, tracker lines, talking heads) while quests still complete. Off by default. [120 downloads on CurseForge](https://www.curseforge.com/wow/addons/no-more-world-quests). |
+| **[ProfessionTraitSearch](https://github.com/graffhyrum/ProfessionTraitSearch)** | ![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=flat-square&logo=lua&logoColor=white) | Searchable specialization index for retail profession spec trees: specializations, sub-specializations, and perks. [39 downloads on CurseForge](https://www.curseforge.com/wow/addons/profession-trait-search). |
 
 ---
 
